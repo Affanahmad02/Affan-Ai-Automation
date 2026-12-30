@@ -11,4 +11,4 @@ AI & Data Science student from Pakistan.
 
 ## Contact
 - LinkedIn: (www.linkedin.com/in/affan-ahmad-644b54458)
-# THANKS FOR READ THIS.
+# Thanks for visiting!

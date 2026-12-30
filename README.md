@@ -1,4 +1,4 @@
-# Affan-intro
+# My-intro
  # Hi, I'm Affan 👋
 AI & Data Science student from Pakistan.
 
